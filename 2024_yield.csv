@@ -1,0 +1,217 @@
+Crop,Replicate,Soil Amendment,Treatment,Rate (t/ha),Full area/Trench,Yield,Fruit Numbers
+Black eyed beans,1,Raw BC-25t/ha,Raw BC,25,Full,461.4,
+Black eyed beans,1,CBS-5t/ha,Carbosoil,5,Full,531.3,
+Black eyed beans,1,CBS-10t/ha,Carbosoil,10,Full,480.7,
+Black eyed beans,1,CBS-25t/ha,Carbosoil,25,Full,528.5,
+Black eyed beans,1,CBS-50t/ha,Carbosoil,50,Full,334.1,
+Black eyed beans,1,CBS-100t/ha,Carbosoil,100,Full,385.6,
+Black eyed beans,1,Control-0,Control,0,Full,452.8,
+Black eyed beans,1,Raw BC-5t/ha,Raw BC,5,Full,505.9,
+Black eyed beans,1,Raw BC-10t/ha,Raw BC,10,Full,479,
+Black eyed beans,1,CBS-5t/ha,Carbosoil,5,Trench,512,
+Black eyed beans,1,CBS-10t/ha,Carbosoil,10,Trench,508.2,
+Black eyed beans,1,CBS-25t/ha,Carbosoil,25,Trench,590.7,
+Black eyed beans,1,CBS-50t/ha,Carbosoil,50,Trench,504.9,
+Black eyed beans,1,Control-0,Control,0,Trench,464.8,
+Black eyed beans,1,Raw BC-5t/ha,Raw BC,5,Trench,502.3,
+Black eyed beans,1,Raw BC-10t/ha,Raw BC,10,Trench,435.9,
+Black eyed beans,1,Raw BC-25t/ha,Raw BC,25,Trench,439.6,
+Black eyed beans,1,E-Comp-10t/ha,E-Compost,10,Trench,451.6,
+Black eyed beans,1,E-Comp-25t/ha,E-Compost,25,Trench,252.3,
+Eggplant,1,CBS-5t/ha,Carbosoil,5,Full,10.13997,50
+Eggplant,2,CBS-5t/ha,Carbosoil,5,Full,13.98209,75
+Eggplant,1,CBS-10t/ha,Carbosoil,10,Full,14.08877,69
+Eggplant,2,CBS-10t/ha,Carbosoil,10,Full,13.26357,60
+Eggplant,1,CBS-25t/ha,Carbosoil,25,Full,15.84081,71
+Eggplant,2,CBS-25t/ha,Carbosoil,25,Full,15.44414,67
+Eggplant,1,CBS-50t/ha,Carbosoil,50,Full,14.60702,59
+Eggplant,2,CBS-50t/ha,Carbosoil,50,Full,14.82453,66
+Eggplant,1,CBS-100t/ha,Carbosoil,100,Full,18.12979,77
+Eggplant,2,CBS-100t/ha,Carbosoil,100,Full,17.1945,68
+Eggplant,1,Control-0,Control,0,Full,13.58075,80
+Eggplant,2,Control-0,Control,0,Full,16.263,58
+Eggplant,1,Raw BC-5t/ha,Raw BC,5,Full,10.95234,57
+Eggplant,2,Raw BC-5t/ha,Raw BC,5,Full,2.23298,23
+Eggplant,1,Raw BC-10t/ha,Raw BC,10,Full,15.49566,61
+Eggplant,2,Raw BC-10t/ha,Raw BC,10,Full,12.91851,63
+Eggplant,1,Raw BC-25t/ha,Raw BC,25,Full,11.59146,53
+Eggplant,2,Raw BC-25t/ha,Raw BC,25,Full,14.47909,69
+Eggplant,1,CBS-5t/ha,Carbosoil,5,Trench,10.44368,38
+Eggplant,2,CBS-5t/ha,Carbosoil,5,Trench,14.24917,59
+Eggplant,1,CBS-10t/ha,Carbosoil,10,Trench,10.35968,39
+Eggplant,2,CBS-10t/ha,Carbosoil,10,Trench,14.46175,62
+Eggplant,1,CBS-25t/ha,Carbosoil,25,Trench,11.73338,45
+Eggplant,2,CBS-25t/ha,Carbosoil,25,Trench,14.52369,58
+Eggplant,1,CBS-50t/ha,Carbosoil,50,Trench,9.73877,45
+Eggplant,2,CBS-50t/ha,Carbosoil,50,Trench,12.55281,52
+Eggplant,1,CBS-100t/ha,Carbosoil,100,Trench,14.36555,82
+Eggplant,2,CBS-100t/ha,Carbosoil,100,Trench,8.874,31
+Eggplant,1,Control-0,Control,0,Trench,6.7317,48
+Eggplant,2,Control-0,Control,0,Trench,5.16627,35
+Eggplant,1,Raw BC-5t/ha,Raw BC,5,Trench,9.69837,46
+Eggplant,2,Raw BC-5t/ha,Raw BC,5,Trench,9.13818,40
+Eggplant,1,Raw BC-10t/ha,Raw BC,10,Trench,12.07517,53
+Eggplant,2,Raw BC-10t/ha,Raw BC,10,Trench,9.28508,41
+Eggplant,1,Raw BC-25t/ha,Raw BC,25,Trench,10.58444,52
+Eggplant,2,Raw BC-25t/ha,Raw BC,25,Trench,9.26017,44
+Grass,1,CBS-5t/ha,Carbosoil,5,Full,12.3,
+Grass,2,CBS-5t/ha,Carbosoil,5,Full,11.7,
+Grass,3,CBS-5t/ha,Carbosoil,5,Full,6.3,
+Grass,4,CBS-5t/ha,Carbosoil,5,Full,5.6,
+Grass,1,CBS-10t/ha,Carbosoil,10,Full,12.4,
+Grass,2,CBS-10t/ha,Carbosoil,10,Full,9.1,
+Grass,3,CBS-10t/ha,Carbosoil,10,Full,3.3,
+Grass,4,CBS-10t/ha,Carbosoil,10,Full,6.4,
+Grass,1,CBS-25t/ha,Carbosoil,25,Full,6.1,
+Grass,2,CBS-25t/ha,Carbosoil,25,Full,8.9,
+Grass,3,CBS-25t/ha,Carbosoil,25,Full,8.6,
+Grass,4,CBS-25t/ha,Carbosoil,25,Full,8.8,
+Grass,1,CBS-50t/ha,Carbosoil,50,Full,9.5,
+Grass,2,CBS-50t/ha,Carbosoil,50,Full,13.7,
+Grass,3,CBS-50t/ha,Carbosoil,50,Full,7.6,
+Grass,1,CBS-100t/ha,Carbosoil,100,Full,3.8,
+Grass,2,CBS-100t/ha,Carbosoil,100,Full,5.6,
+Grass,3,CBS-100t/ha,Carbosoil,100,Full,6.7,
+Grass,4,CBS-100t/ha,Carbosoil,100,Full,8.9,
+Grass,1,Control-0,Control,0,Full,12,
+Grass,2,Control-0,Control,0,Full,11,
+Grass,3,Control-0,Control,0,Full,5.1,
+Grass,4,Control-0,Control,0,Full,6.9,
+Grass,1,Raw BC-5t/ha,Raw BC,5,Full,8.5,
+Grass,2,Raw BC-5t/ha,Raw BC,5,Full,8.1,
+Grass,3,Raw BC-5t/ha,Raw BC,5,Full,7.9,
+Grass,4,Raw BC-5t/ha,Raw BC,5,Full,10,
+Grass,1,Raw BC-10t/ha,Raw BC,10,Full,5.8,
+Grass,2,Raw BC-10t/ha,Raw BC,10,Full,9.2,
+Grass,3,Raw BC-10t/ha,Raw BC,10,Full,7.2,
+Grass,4,Raw BC-10t/ha,Raw BC,10,Full,10.5,
+Grass,1,Raw BC-25t/ha,Raw BC,25,Full,4.7,
+Grass,2,Raw BC-25t/ha,Raw BC,25,Full,12.9,
+Grass,3,Raw BC-25t/ha,Raw BC,25,Full,4.9,
+Grass,4,Raw BC-25t/ha,Raw BC,25,Full,8.2,
+Grass,1,CBS-5t/ha,Carbosoil,5,Trench,7,
+Grass,2,CBS-5t/ha,Carbosoil,5,Trench,9.4,
+Grass,3,CBS-5t/ha,Carbosoil,5,Trench,5,
+Grass,4,CBS-5t/ha,Carbosoil,5,Trench,5.6,
+Grass,1,CBS-10t/ha,Carbosoil,10,Trench,8.3,
+Grass,2,CBS-10t/ha,Carbosoil,10,Trench,5.2,
+Grass,3,CBS-10t/ha,Carbosoil,10,Trench,6.6,
+Grass,4,CBS-10t/ha,Carbosoil,10,Trench,8.8,
+Grass,1,CBS-25t/ha,Carbosoil,25,Trench,4.2,
+Grass,2,CBS-25t/ha,Carbosoil,25,Trench,7.7,
+Grass,3,CBS-25t/ha,Carbosoil,25,Trench,6.5,
+Grass,4,CBS-25t/ha,Carbosoil,25,Trench,6.1,
+Grass,1,CBS-50t/ha,Carbosoil,50,Trench,8.4,
+Grass,2,CBS-50t/ha,Carbosoil,50,Trench,8.9,
+Grass,3,CBS-50t/ha,Carbosoil,50,Trench,11.7,
+Grass,1,CBS-100t/ha,Carbosoil,100,Trench,6.9,
+Grass,2,CBS-100t/ha,Carbosoil,100,Trench,6.6,
+Grass,3,CBS-100t/ha,Carbosoil,100,Trench,5,
+Grass,4,CBS-100t/ha,Carbosoil,100,Trench,9.1,
+Grass,1,Control-0,Control,0,Trench,6.6,
+Grass,2,Control-0,Control,0,Trench,6.1,
+Grass,3,Control-0,Control,0,Trench,5.7,
+Grass,4,Control-0,Control,0,Trench,6.6,
+Grass,1,Raw BC-5t/ha,Raw BC,5,Trench,7.1,
+Grass,2,Raw BC-5t/ha,Raw BC,5,Trench,4.5,
+Grass,3,Raw BC-5t/ha,Raw BC,5,Trench,5.9,
+Grass,4,Raw BC-5t/ha,Raw BC,5,Trench,2.2,
+Grass,1,Raw BC-10t/ha,Raw BC,10,Trench,5.7,
+Grass,2,Raw BC-10t/ha,Raw BC,10,Trench,5.9,
+Grass,3,Raw BC-10t/ha,Raw BC,10,Trench,4.4,
+Grass,4,Raw BC-10t/ha,Raw BC,10,Trench,4.6,
+Grass,1,Raw BC-25t/ha,Raw BC,25,Trench,6.7,
+Grass,2,Raw BC-25t/ha,Raw BC,25,Trench,5.7,
+Grass,3,Raw BC-25t/ha,Raw BC,25,Trench,6.1,
+Grass,4,Raw BC-25t/ha,Raw BC,25,Trench,4.3,
+Grass,5,Raw BC-25t/ha,Raw BC,25,Trench,6.7,
+Green Pepper,1,CBS-5t/ha,Carbosoil,5,Full,8.64503,125
+Green Pepper,1,CBS-10t/ha,Carbosoil,10,Full,8.98434,112
+Green Pepper,1,CBS-25t/ha,Carbosoil,25,Full,6.99733,95
+Green Pepper,1,CBS-50t/ha,Carbosoil,50,Full,9.31009,129
+Green Pepper,1,CBS-100t/ha,Carbosoil,100,Full,11.22571,152
+Green Pepper,1,Control-0,Control,0,Full,8.24975,124
+Green Pepper,1,Raw BC-5t/ha,Raw BC,5,Full,6.44741,89
+Green Pepper,1,Raw BC-10t/ha,Raw BC,10,Full,5.89839,68
+Green Pepper,1,Raw BC-25t/ha,Raw BC,25,Full,4.32522,54
+Green Pepper,1,CBS-5t/ha,Carbosoil,5,Trench,6.24721,81
+Green Pepper,1,CBS-10t/ha,Carbosoil,10,Trench,9.73537,114
+Green Pepper,1,CBS-25t/ha,Carbosoil,25,Trench,7.46771,93
+Green Pepper,1,CBS-50t/ha,Carbosoil,50,Trench,11.39503,122
+Green Pepper,1,CBS-100t/ha,Carbosoil,100,Trench,9.41856,122
+Green Pepper,1,Control-0,Control,0,Trench,6.47368,64
+Green Pepper,1,Raw BC-5t/ha,Raw BC,5,Trench,6.60444,91
+Green Pepper,1,Raw BC-10t/ha,Raw BC,10,Trench,9.20771,96
+Green Pepper,1,Raw BC-25t/ha,Raw BC,25,Trench,6.77146,92
+Lettuce,1,CBS-5t/ha,Carbosoil,5,Full,8.7,
+Lettuce,1,CBS-10t/ha,Carbosoil,10,Full,8.9,
+Lettuce,1,CBS-25t/ha,Carbosoil,25,Full,9,
+Lettuce,1,CBS-50t/ha,Carbosoil,50,Full,8.9,
+Lettuce,1,CBS-100t/ha,Carbosoil,100,Full,9.1,
+Lettuce,1,Control-0,Control,0,Full,9,
+Lettuce,1,Raw BC-5t/ha,Raw BC,5,Full,7.7,
+Lettuce,1,Raw BC-10t/ha,Raw BC,10,Full,7.4,
+Lettuce,1,Raw BC-25t/ha,Raw BC,25,Full,8.5,
+Lettuce,1,CBS-5t/ha,Carbosoil,5,Trench,13.4,
+Lettuce,1,CBS-10t/ha,Carbosoil,10,Trench,10.2,
+Lettuce,1,CBS-25t/ha,Carbosoil,25,Trench,11.9,
+Lettuce,1,CBS-50t/ha,Carbosoil,50,Trench,14.7,
+Lettuce,1,CBS-100t/ha,Carbosoil,100,Trench,12.2,
+Lettuce,1,Control-0,Control,0,Trench,12.9,
+Lettuce,1,Raw BC-5t/ha,Raw BC,5,Trench,9.5,
+Lettuce,1,Raw BC-10t/ha,Raw BC,10,Trench,8.7,
+Lettuce,1,Raw BC-25t/ha,Raw BC,25,Trench,11.7,
+Peanuts,1,CBS-5t/ha,Carbosoil,5,Full,477.89,
+Peanuts,1,CBS-10t/ha,Carbosoil,10,Full,218.09,
+Peanuts,1,CBS-25t/ha,Carbosoil,25,Full,329.54,
+Peanuts,1,CBS-50t/ha,Carbosoil,50,Full,434.12,
+Peanuts,1,CBS-100t/ha,Carbosoil,100,Full,335.97,
+Peanuts,1,Control-0,Control,0,Full,156.97,
+Peanuts,1,Raw BC-5t/ha,Raw BC,5,Full,370.38,
+Peanuts,1,Raw BC-10t/ha,Raw BC,10,Full,385.52,
+Peanuts,1,Raw BC-25t/ha,Raw BC,25,Full,397.52,
+Peanuts,1,CBS-5t/ha,Carbosoil,5,Trench,797.23,
+Peanuts,1,CBS-10t/ha,Carbosoil,10,Trench,416.25,
+Peanuts,1,CBS-25t/ha,Carbosoil,25,Trench,988.22,
+Peanuts,1,CBS-50t/ha,Carbosoil,50,Trench,697.87,
+Peanuts,1,CBS-100t/ha,Carbosoil,100,Trench,582.23,
+Peanuts,1,Control-0,Control,0,Trench,448.33,
+Peanuts,1,Raw BC-5t/ha,Raw BC,5,Trench,792.14,
+Peanuts,1,Raw BC-10t/ha,Raw BC,10,Trench,376.24,
+Peanuts,1,Raw BC-25t/ha,Raw BC,25,Trench,501.63,
+Tomato,1,CBS-5t/ha,Carbosoil,5,Full,4.32065,71
+Tomato,1,CBS-10t/ha,Carbosoil,10,Full,4.9774,60
+Tomato,1,CBS-25t/ha,Carbosoil,25,Full,4.30616,83
+Tomato,1,CBS-50t/ha,Carbosoil,50,Full,2.403,42
+Tomato,1,CBS-100t/ha,Carbosoil,100,Full,3.82756,68
+Tomato,1,Control-0,Control,0,Full,0.52987,6
+Tomato,1,Raw BC-5t/ha,Raw BC,5,Full,3.91132,48
+Tomato,1,Raw BC-10t/ha,Raw BC,10,Full,0.77907,10
+Tomato,1,Raw BC-25t/ha,Raw BC,25,Full,4.79108,69
+Tomato,1,CBS-5t/ha,Carbosoil,5,Trench,7.23461,103
+Tomato,1,CBS-10t/ha,Carbosoil,10,Trench,3.13908,47
+Tomato,1,CBS-25t/ha,Carbosoil,25,Trench,0.54513,7
+Tomato,1,CBS-50t/ha,Carbosoil,50,Trench,9.36113,109
+Tomato,1,CBS-100t/ha,Carbosoil,100,Trench,3.33585,42
+Tomato,1,Control-0,Control,0,Trench,4.74242,57
+Tomato,1,Raw BC-5t/ha,Raw BC,5,Trench,7.16518,112
+Tomato,1,Raw BC-10t/ha,Raw BC,10,Trench,3.1652,43
+Tomato,1,Raw BC-25t/ha,Raw BC,25,Trench,2.55122,31
+White beans,1,CBS-5t/ha,Carbosoil,5,Full,510.52,
+White beans,1,CBS-10t/ha,Carbosoil,10,Full,578.41,
+White beans,1,CBS-25t/ha,Carbosoil,25,Full,505.87,
+White beans,1,CBS-50t/ha,Carbosoil,50,Full,558.81,
+White beans,1,CBS-100t/ha,Carbosoil,100,Full,407.66,
+White beans,1,Control-0,Control,0,Full,413.69,
+White beans,1,Raw BC-5t/ha,Raw BC,5,Full,417.81,
+White beans,1,Raw BC-10t/ha,Raw BC,10,Full,592.34,
+White beans,1,Raw BC-25t/ha,Raw BC,25,Full,536.66,
+White beans,1,CBS-5t/ha,Carbosoil,5,Trench,549.38,
+White beans,1,CBS-10t/ha,Carbosoil,10,Trench,618.84,
+White beans,1,CBS-25t/ha,Carbosoil,25,Trench,602.04,
+White beans,1,CBS-50t/ha,Carbosoil,50,Trench,585.44,
+White beans,1,CBS-100t/ha,Carbosoil,100,Trench,614.15,
+White beans,1,Control-0,Control,0,Trench,475.16,
+White beans,1,Raw BC-5t/ha,Raw BC,5,Trench,511.84,
+White beans,1,Raw BC-10t/ha,Raw BC,10,Trench,586.26,
+White beans,1,Raw BC-25t/ha,Raw BC,25,Trench,512.63,
